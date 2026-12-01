@@ -1,6 +1,6 @@
 # Junteng Liu — Academic Homepage
 
-Personal academic homepage of Junteng Liu, built with the [Academic Pages](https://github.com/academicpages/academicpages.github.io) Jekyll template and hosted on GitHub Pages.
+Personal academic homepage of Junteng Liu, built with the [Academic Pages](https://github.com/academicpages/academicpages.github.io) Jekyll template for GitHub Pages.
 
 ## Pages
 
@@ -13,6 +13,10 @@ Personal academic homepage of Junteng Liu, built with the [Academic Pages](https
 * `_data/navigation.yml` — header navigation.
 * `_pages/about.md` — main personal page, including the publication list.
 * `_publications/` — individual publication records.
+
+## Publishing
+
+The `jekyll.yml` workflow builds the site and deploys it to GitHub Pages on pushes to `master`. In the repository's **Settings -> Pages**, select **GitHub Actions** as the build and deployment source. The site is then available at `https://spallaselvylt934-debug.github.io/LJT-Homepage/`.
 
 ## Publication List
 
